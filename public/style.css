@@ -1,0 +1,99 @@
+
+/* Reset básico */
+* { box-sizing: border-box; margin:0; padding:0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background: #f4f4f6; color: #111; }
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1428a0;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+header h1 { font-size: 1.8rem; }
+#carrito { cursor: pointer; font-weight: bold; }
+
+/* Grid de productos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Card producto */
+.producto {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.producto img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+.producto h3 { margin-bottom: 0.5rem; font-size: 1.2rem; color: #1428a0; }
+.producto p { margin-bottom: 0.5rem; font-weight: bold; color: #333; }
+.producto button {
+  background: #1428a0;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.producto button:hover { background: #0f1e80; }
+
+/* Carrito */
+#cart-view, #confirmation-view {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+th, td { padding: 0.8rem; text-align: center; border-bottom: 1px solid #ddd; }
+th { background: #1428a0; color: white; }
+td button { background: #c70039; }
+td button:hover { background: #a5002f; }
+
+/* Totales */
+p { font-weight: bold; margin: 0.5rem 0; }
+
+/* Botones volver / comprar */
+#comprar, #volver, #volver-productos {
+  background: #1428a0;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
+}
+#comprar:hover, #volver:hover, #volver-productos:hover { background: #0f1e80; }
+
+/* Vista confirmación */
+#confirmation-view ul { list-style: none; padding-left: 0; }
+#confirmation-view li { margin-bottom: 0.5rem; }
+
+/* Responsive */
+@media(max-width: 600px){
+  .grid { grid-template-columns: 1fr; }
+  .producto img { width: 100%; height: auto; }
+}

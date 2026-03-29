@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "nombre": "Samsung Galaxy S23 Ultra",
+    "precio": 1400,
+    "stock": 5,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-s23-ultra/gallery/es-galaxy-s23-ultra-s918-sm-s918bzadeue-536188231?$720_576_PNG$"
+  },
+  {
+    "id": "2",
+    "nombre": "Samsung Galaxy S23",
+    "precio": 1200,
+    "stock": 7,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-s23/gallery/es-galaxy-s23-s911-sm-s911bzadeue-530845930?$720_576_PNG$"
+  },
+  {
+    "id": "3",
+    "nombre": "Samsung Galaxy Z Fold 5",
+    "precio": 2000,
+    "stock": 3,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-z-fold5/gallery/es-galaxy-z-fold5-f936-sm-f936bzadeue-536230891?$720_576_PNG$"
+  },
+  {
+    "id": "4",
+    "nombre": "Samsung Galaxy Tab S9",
+    "precio": 900,
+    "stock": 4,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-tab-s9/gallery/es-galaxy-tab-s9-t730-sm-t730nzkadbt-536356603?$720_576_PNG$"
+  },
+  {
+    "id": "5",
+    "nombre": "Samsung Galaxy Watch 6",
+    "precio": 400,
+    "stock": 10,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-watch6/gallery/es-galaxy-watch6-40mm-sm-r930nzkdeub-532918034?$720_576_PNG$"
+  },
+  {
+    "id": "6",
+    "nombre": "Samsung Galaxy Buds 3",
+    "precio": 200,
+    "stock": 15,
+    "imagen": "https://images.samsung.com/is/image/samsung/p6pim/es/galaxy-buds3/gallery/es-galaxy-buds3-sm-r190nzkadeub-531731483?$720_576_PNG$"
+  }
+]

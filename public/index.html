@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Samsung</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Pixel Galaxy</h1>
+  <div id="carrito">🛒 Carrito (<span id="cart-count">0</span>)</div>
+</header>
+<main>
+  <!-- Vista Productos -->
+  <section id="products-view">
+    <h2>Productos</h2>
+    <div id="productos" class="grid"></div>
+  </section>
+
+  <!-- Vista Carrito -->
+  <section id="cart-view" class="oculto">
+    <h2>Carrito</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio Unitario</th>
+          <th>Subtotal</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+    <p>Subtotal: $<span id="subtotal">0</span></p>
+    <p>IVA 19%: $<span id="iva">0</span></p>
+    <p>Total: $<span id="total">0</span></p>
+    <button id="comprar">Comprar ahora</button>
+    <button id="volver">Volver a productos</button>
+  </section>
+
+  <!-- Vista Confirmación -->
+  <section id="confirmation-view" class="oculto">
+    <h2>Compra Exitosa 🎉</h2>
+    <p>ID de venta: <span id="venta-id"></span></p>
+    <p>Fecha: <span id="venta-fecha"></span></p>
+    <h3>Detalle de items:</h3>
+    <ul id="venta-items"></ul>
+    <p>Subtotal: $<span id="venta-subtotal"></span></p>
+    <p>IVA 19%: $<span id="venta-iva"></span></p>
+    <p>Total: $<span id="venta-total"></span></p>
+    <button id="volver-productos">Volver a productos</button>
+  </section>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
